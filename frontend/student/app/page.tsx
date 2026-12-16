@@ -1,2 +1,3 @@
 import { StudentDashboard } from "../components/student-dashboard";
-export default function Home() { return <StudentDashboard/>; }
+import { PortalGate } from "../components/portal-auth";
+export default function Home() { return <PortalGate role="STUDENT"><StudentDashboard/></PortalGate>; }

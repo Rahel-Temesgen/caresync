@@ -1,0 +1,15 @@
+export const parentSections = {
+  children: { title: "My children", description: "View school information for children linked to your parent account.", empty: "Linked student profiles will appear here after the school account is connected." },
+  attendance: { title: "Attendance", description: "Follow daily attendance and arrival or departure updates.", empty: "Attendance and arrival/departure records from school staff will appear here." },
+  homework: { title: "Homework & assignments", description: "See assigned work, due dates, and completion updates.", empty: "Homework and assignment details will appear here when teachers publish them." },
+  recommendations: { title: "Teacher recommendations", description: "Review approved guidance shared by your child's teachers.", empty: "Teacher recommendations approved for parent viewing will appear here." },
+  "arrival-departure": { title: "Arrival & departure", description: "Review school-recorded arrival and departure notifications.", empty: "Arrival and departure updates will appear here when recorded by school staff." },
+  "behavior-reports": { title: "Behavior reports", description: "Read reports that the school has approved for parent access.", empty: "Behavior reports shared by authorized school staff will appear here." },
+  notifications: { title: "Notifications", description: "Review important school updates for your linked children.", empty: "Parent notifications will appear here after the school system is connected." },
+  profile: { title: "Parent profile", description: "View the account and guardian details permitted by your school.", empty: "Your school-managed parent profile will appear here after sign-in is connected." },
+  fees: { title: "Fees", description: "Review charges and payment allocations for your linked child.", empty: "There are no fee or payment records for this child yet." },
+  "star-of-week": { title: "Star of the Week", description: "See the class recognition selected by the teaching team.", empty: "No Star of the Week has been recorded for this class yet." },
+  "weekly-report": { title: "Weekly report", description: "Review teacher-approved summaries from the school week.", empty: "No approved weekly report is available for this child yet." },
+  conversations: { title: "Teacher messages", description: "Review conversations between your family and your child’s teachers.", empty: "There are no teacher conversations yet." },
+  feedback: { title: "Feedback to school", description: "Send a comment to your school or one of your child’s teachers.", empty: "You have not sent any feedback yet." },
+} as const;

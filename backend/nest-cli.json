@@ -1,0 +1,6 @@
+{
+  "collection": "@nestjs/schematics",
+  "sourceRoot": ".",
+  "entryFile": "src/main",
+  "compilerOptions": { "deleteOutDir": true, "webpack": false }
+}

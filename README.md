@@ -1,20 +1,18 @@
-# caresync
+# CareSync
 
-The repository is organized as a shared project for four separately developed modules. The student dashboard is the first active frontend.
+CareSync is an integrated school management project with one unified Next.js frontend and a shared NestJS API/MySQL database.
 
-## Structure
+## Project layout
 
-- frontend/student — Next.js student dashboard
-- frontend/parent — reserved for the parent module
-- frontend/teacher — reserved for the teacher module
-- frontend/admin — reserved for the school administrator module
-- backend — shared backend structure, awaiting the team's API and database decisions
-- docs/API_CONTRACT.md — draft API contract for review with the backend team
-- docs/DATABASE_SCHEMA.md — shared data ownership and schema planning
-- docs/SETUP.md — setup steps
+- `frontend/unified` — The active frontend. It serves the welcome page, role-specific sign-in, and protected student, parent, teacher, and admin portals on port 3000.
+- `frontend/student`, `frontend/parent`, `frontend/teacher`, `frontend/admin` — Preserved original portals for reference during migration; they are not the active frontend.
+- `backend` — NestJS API, role guards, Prisma schema/migrations, and fictional seed records.
+- `docs/API_CONTRACT.md` — API URLs, auth, request rules, roles, and routes.
+- `docs/DATABASE_SCHEMA.md` — shared records and relationships.
+- `docs/SETUP.md` — local setup, demo sign-ins, and database commands.
 
-## Student module
+## Local development
 
-Open frontend/student and follow docs/SETUP.md. Student data remains in clear empty states until the module is connected to the shared school API. The student module must use shared identifiers and must not create duplicate student, parent, teacher, class, subject, or academic-year records.
+Follow [docs/SETUP.md](docs/SETUP.md). The local backend uses MySQL without Docker. Its idempotent fictional seed provisions one administrator, seven teachers, ten two-parent families, and twenty students. Never use the documented demo credentials with real student data.
 
-The API contract is still a draft. Confirm authentication, endpoint names, shared IDs, and data permissions with the team before implementing backend routes or database models.
+The unified frontend offers `/login/student`, `/login/parent`, `/login/teacher`, and `/login/admin`. The backend verifies the actual account role for every session. Accounts are provisioned by the school; public registration is disabled. Student requests resolve the student's own profile from the session. Parent access is checked against the parent-child relationship. Teachers are scoped to assigned classes. Student-to-teacher direct messages are not supported.

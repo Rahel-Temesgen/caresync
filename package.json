@@ -1,0 +1,8 @@
+{
+  "name": "caresync",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start:dev": "node scripts/start-dev.mjs"
+  }
+}

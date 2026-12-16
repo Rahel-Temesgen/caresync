@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./auth.css";
 :root { color-scheme:light; --bg:#f7f5fb; --surface:#fff; --surface-2:#fcfaff; --ink:#252842; --muted:#77788f; --line:#e9e5f0; --purple:#7654a6; --purple-dark:#563b82; --lav:#f0eafa; --pink:#d875a0; --pink-soft:#fbeaf1; --peach-soft:#fbf0e8; --shadow:0 5px 18px rgba(50,35,75,.035); }
 :root[data-theme="dark"] { color-scheme:dark; --bg:#171521; --surface:#211e2d; --surface-2:#282438; --ink:#f0edf7; --muted:#aaa3ba; --line:#373146; --purple:#c4a8eb; --purple-dark:#d9c8f3; --lav:#352c45; --pink:#f09abd; --pink-soft:#3d2837; --peach-soft:#392d30; --shadow:0 5px 18px rgba(0,0,0,.16); }
 * { box-sizing:border-box; } html,body { min-height:100%; } body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; transition:background-color .2s,color .2s; }
